@@ -1,21 +1,46 @@
-<header class="dark:bg-zinc-900 text-white w-full justify-between shadow-md flex py-4 px-6">
-    <div class="logo">
-        <img src="IMG/logo.png" alt="logo">
+<header class="dark:bg-zinc-800 text-white w-full justify-between shadow-md flex py-4 px-6">
+    <div class="logo mr-12">
+        <a href="">
+            <img src="IMG/logo3.png" alt="logo">
+        </a>
     </div>
-    <nav class="flex items-center gap-16 text-sm font-medium">
-        <a class="flex items-center hover:text-green-400 transition" href="#">
-            <i class="fa-solid fa-trophy mr-3"></i> Inicio
+    <nav class="flex items-center lg:gap-14 sm:gap-9 gap-4 text-sm font-medium items">
+        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#">
+            <i class="fa-solid fa-house-chimney md:mr-3"></i>
+            <span class="hidden md:inline">Inicio</span>
         </a>
-        <a class="flex items-center hover:text-green-400 transition" href="#">
-            <i class="fa-solid fa-magnifying-glass mr-3"></i> Buscar torneos
+        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#">
+            <i class="fa-solid fa-magnifying-glass md:mr-3"></i>
+            <span class="hidden md:inline">Torneos</span>
         </a>
-        <a class="flex items-center hover:text-green-400 transition" href="#">
-            <i class="fa-solid fa-coins mr-3"></i> Precios
+        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#">
+            <i class="fa-solid fa-circle-question md:mr-3"></i> <span class="hidden md:inline">FaQ</span>
         </a>
-        
-        <!-- Botón Iniciar sesión -->
-        <button class="bg-slate-500 hover:bg-slate-600 text-white font-semibold px-4 py-1.5 rounded-md">
-            INICIAR SESIÓN
-        </button>
+        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#">
+            <i class="fa-solid fa-user md:mr-3"></i> 
+            <span class="hidden md:inline">Iniciar Sesión</span>
+        </a>
+
+        <!--PARA ADMIN-->
+        <!-- <div (click)="abrirMenu()">
+            <div class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-full cursor-pointer">
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-chevron-down text-xs ml-3"></i>
+            </div>
+
+            <div class="menu-desplegable dark:bg-zinc-600 text-white absolute right-4 mt-2 rounded-lg shadow-lg z-50 p-3"
+                [class.hidden]="!menuAbierto" [class.flex]="menuAbierto" [class.flex-col]="menuAbierto">
+                <a href="#" class="px-4 py-3 item-menu hover:dark:bg-zinc-400 rounded-md">
+                    <i class="fa-solid fa-user ml-auto mr-3"></i>Mi cuenta
+                </a>
+                <a href="#" class="px-4 py-3 item-menu hover:dark:bg-zinc-400 rounded-md">
+                    <i class="fa-solid fa-trophy ml-auto mr-3"></i>Mis torneos
+                </a>
+                <a href="#" class="px-4 py-3 item-menu hover:dark:bg-zinc-400 rounded-md">
+                    <i class="fa-solid fa-right-from-bracket ml-auto mr-3"></i>Cerrar sesión
+                </a>
+            </div>
+        </div> -->
+
     </nav>
 </header>
