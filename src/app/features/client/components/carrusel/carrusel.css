@@ -1,0 +1,21 @@
+:host {
+    --swiper-navigation-color: #ffffff;
+    --swiper-pagination-color: #ffffff;
+    --swiper-pagination-bullet-size: 10px;
+    --swiper-pagination-bullet-inactive-color: rgba(255, 255, 255, 0.3);
+    --swiper-pagination-bullet-inactive-opacity: 1;
+}
+swiper-container {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+    swiper-container::part(navigation) {
+        display: none !important;
+    }
+    
+    swiper-container::part(button-prev),
+    swiper-container::part(button-next) {
+        display: none !important;
+    }
+}
