@@ -1,5 +1,5 @@
 import { Component, HostListener } from '@angular/core';
-import { Router, RouterModule } from '@angular/router'
+import { Router, RouterModule, Routes } from '@angular/router'
 import { CommonModule } from '@angular/common';
 @Component({
   selector: 'app-header',
@@ -21,4 +21,18 @@ export class Header {
   //     this.menuAbierto = false;
   //   }
   // }
+
+  // Método para scroll a cualquier sección
+  scrollToSection(sectionId: string, event: Event) {
+    event.preventDefault();
+    const element = document.getElementById(sectionId);
+    if (element) {
+      // Ajustar offset para compensar header fijo
+      const offsetTop = element.offsetTop - 0; // 100px de margen
+      window.scrollTo({
+        top: offsetTop,
+        behavior: 'smooth'
+      });
+    }
+  }
 }

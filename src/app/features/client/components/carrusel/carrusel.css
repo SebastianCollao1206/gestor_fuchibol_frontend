@@ -9,7 +9,7 @@ swiper-container {
   width: 100%;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
     swiper-container::part(navigation) {
         display: none !important;
     }
@@ -19,3 +19,4 @@ swiper-container {
         display: none !important;
     }
 }
+

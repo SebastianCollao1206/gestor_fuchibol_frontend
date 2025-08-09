@@ -1,41 +1,35 @@
-<section class="bg-gradient-to-b from-zinc-900 to-zinc-900 lg:py-20 py-10 md:py-15 px-6 lg:px-20 md:px-13">
-
-    <h1 class="text-2xl md:text-4xl lg:text-5xl font-bold text-white leading-normal text-center mb-9">
+<section class="seccion" id="faq">
+    <h1 class="titulo text-center mb-9">
         Preguntas Frecuentes
     </h1>
 
-    <div class="grid lg:grid-cols-2 grid-cols-1 gap-10">
-
+    <div class="grid lg:grid-cols-2 grid-cols-1 gap-10 mt-5">
         <div class="p-5 items-center hidden lg:flex animate-slide">
-            <img src="https://tuzosozumba.com.mx/wp-content/themes/football-academy-pro/images/faq.png" alt="">
+            <img src="https://tuzosozumba.com.mx/wp-content/themes/football-academy-pro/images/faq.png"
+                alt="Imagen FAQ">
         </div>
 
-        <div class=" mx-auto">
-            <div *ngFor="let faqItem of faqItems; trackBy: trackByFaqId" class="border-b border-zinc-700 mb-4">
+        <div class="mx-auto">
+            <div *ngFor="let pregunta of preguntas" class="border-b border-zinc-600 mb-2">
 
-                <button (click)="toggleFAQ(faqItem)"
-                    class="w-full text-left py-6 flex justify-between items-center hover:bg-zinc-800 transition-colors duration-200 px-4 rounded-lg">
-
-                    <h3 class="text-lg md:text-xl text-white leading-normal ">
-                        {{ faqItem.question }}
+                <button (click)="togglePregunta(pregunta)"
+                    class="w-full mb-2 text-left py-4 flex justify-between gap-6 items-center hover:bg-zinc-800 transition-colors duration-500 px-4 rounded-lg">
+                    <h3 class="texto-mediano text-white">
+                        {{ pregunta.pregunta }}
                     </h3>
-
-                    <p class="fas fa-plus text-gray-300  text-justify transition-transform duration-300"
-                        [class.rotate-45]="faqItem.isOpen">
-                    </p>
-
+                    <i class="fas text-gray-300 transition-transform duration-300"
+                        [ngClass]="pregunta.abierta ? 'fa-minus' : 'fa-plus'"></i>
                 </button>
 
-                <div class="overflow-hidden transition-all duration-300 ease-in-out px-4"
-                    [class.max-h-0]="!faqItem.isOpen" [class.max-h-48]="faqItem.isOpen" [class.pt-4]="faqItem.isOpen">
-
-                    <p class="text-gray-300 text-justify pb-4">
-                        {{ faqItem.answer }}
+                <div class="overflow-hidden transition-all duration-500 ease-in-out px-4"
+                    [class.max-h-0]="!pregunta.abierta" [class.max-h-90]="pregunta.abierta"
+                    [class.pt-0]="pregunta.abierta" [class.pt-1]="pregunta.abierta">
+                    <p class="text-gray-300 text-justify pb-4 texto-pequeño">
+                        {{ pregunta.respuesta }}
                     </p>
-
                 </div>
+
             </div>
         </div>
     </div>
-
 </section>
