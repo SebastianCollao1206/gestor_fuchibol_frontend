@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterModule, Router } from '@angular/router';
 
 @Component({
   selector: 'app-footer',
@@ -8,6 +9,9 @@ import { CommonModule } from '@angular/common';
   styleUrl: './footer.css'
 })
 export class Footer {
+
+  constructor(private router: Router) { }
+
   currentYear = new Date().getFullYear();
   
   redes = [
@@ -21,14 +25,13 @@ export class Footer {
     plataforma: [
       { texto: 'Buscar Torneos', url: '#' },
       { texto: 'Crear Torneo', url: '#' },
-      { texto: 'Mi Equipo', url: '#' },
-      { texto: 'Estadísticas', url: '#' }
+      { texto: 'FaQ', url: '#' },
+      { texto: 'Inicio', url: '#' }
     ],
     soporte: [
-      { texto: 'Centro de Ayuda', url: '#' },
-      { texto: 'Contacto', url: '#' },
-      { texto: 'Preguntas Frecuentes', url: '#faq' },
-      { texto: 'Reportar Problema', url: '#' }
+      { texto: 'fut_control@gmail.com', url: '#' },
+      { texto: '970-427-451', url: '#' },
+     
     ],
     legal: [
       { texto: 'Términos de Servicio', url: '#' },
@@ -37,4 +40,12 @@ export class Footer {
       { texto: 'Aviso Legal', url: '#' }
     ]
   };
+
+  getFooterClass(): string {
+    const route = this.router.url;
+    if (route === '/' || route === '/index') {
+      return '';
+    }
+    return 'border-t-2 border-zinc-600';
+  }
 }

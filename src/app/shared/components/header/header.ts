@@ -9,6 +9,8 @@ import { CommonModule } from '@angular/common';
 })
 export class Header {
 
+  constructor(private router: Router) {}
+
   //PARA ADMIN
   // menuAbierto = false;
   
@@ -28,11 +30,19 @@ export class Header {
     const element = document.getElementById(sectionId);
     if (element) {
       // Ajustar offset para compensar header fijo
-      const offsetTop = element.offsetTop - 0; // 100px de margen
+      const offsetTop = element.offsetTop - 0;
       window.scrollTo({
         top: offsetTop,
         behavior: 'smooth'
       });
     }
+  }
+
+  getHeaderClass(): string {
+    const route = this.router.url;
+    if (route === '/' || route === '/index') {
+      return '';
+    }
+    return 'dark:bg-zinc-900 border-b-2 border-zinc-600 relative';
   }
 }

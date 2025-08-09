@@ -35,7 +35,7 @@
 </section> -->
 
 <section
-  class="bg-[url(/IMG/fondo2.png)] bg-cover bg-[position:75%_100%] md:bg-[position:80%_100%]  lg:bg-center justify-center flex items-center h-screen seccion">
+  class="bg-[url(/IMG/fondo2.png)] bg-cover bg-[position:75%_100%] md:bg-[position:80%_100%]  lg:bg-center justify-center flex items-center h-screen seccion h:screen">
   <div class="absolute inset-0 bg-gradient-to-r from-zinc-900 via-transparent to-zinc-900 opacity-90 z-0"></div>
   <div class="absolute inset-0 bg-gradient-to-b from-zinc-900 via-transparent to-zinc-900 opacity-90 z-0"></div>
 
@@ -67,9 +67,7 @@
 
 
 <section class="seccion">
-
   <h1 class="titulo text-center mb-9">¿Cómo funciona?</h1>
-
   <div class="mx-auto grid md:grid-cols-3 gap-9 lg:gap-9 md:gap-5">
     <div class="dark:bg-zinc-600 rounded-3xl p-6 shadow-lg relative
     hover:bg-gradient-to-br hover:from-zinc-700 hover:to-green-400
@@ -120,3 +118,46 @@
 <app-carrusel></app-carrusel>
 
 <app-faq></app-faq>
+
+<section
+  class="relative bg-[url('https://img.freepik.com/fotos-premium/balon-futbol-o-futbol-negro-sobre-fondo-negro-reflejos-superficie-texturizada_158001-4281.jpg')] bg-cover bg-center seccion">
+  <div class="absolute inset-0 bg-gradient-to-r from-zinc-900 via-transparent to-zinc-900 opacity-80"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-zinc-900 via-transparent to-zinc-900 opacity-100"></div>
+
+  <div class="relative z-10">
+    <h1 class="titulo text-center mb-12 text-white">
+      Nuestras Estadísticas
+    </h1>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 text-center">
+
+      <div class="relative flex flex-col items-center">
+        <div
+          class="p-10 w-40 h-40 lg:w-50 lg:h-50 md:w-45 md:h-45 bg-white/10 backdrop-blur-lg rounded-full flex flex-col items-center justify-center relative before:content-[''] before:absolute before:inset-0 before:border-2 before:border-blue-600 before:border-b-transparent before:rounded-full before:pointer-events-none before:animate-spin">
+          <i class="fas fa-trophy text-gray-400 lg:text-4xl md:text-3xl text-2xl mb-5"></i>
+          <span class="font-semibold lg:text-3xl text-2xl text-white">+ 500</span>
+          <p class="text-white texto-pequeño">Torneos realizados</p>
+        </div>
+      </div>
+
+      <div class="relative flex flex-col items-center">
+        <div
+          class="p-10 w-40 h-40 lg:w-50 lg:h-50 md:w-45 md:h-45 bg-white/10 backdrop-blur-lg rounded-full flex flex-col items-center justify-center relative before:content-[''] before:absolute before:inset-0 before:border-2 before:border-green-600 before:border-b-transparent before:rounded-full before:pointer-events-none before:animate-spin">
+          <i class="fas fa-user text-gray-400 lg:text-4xl md:text-3xl text-2xl mb-5"></i>
+          <span class="font-semibold lg:text-3xl text-2xl text-white">+ 1500</span>
+          <p class="text-white texto-pequeño">Jugadores</p>
+        </div>
+      </div>
+
+      <div class="relative flex flex-col items-center lg:col-span-1 md:col-span-2 sm:col-span-2 col-span-1">
+        <div
+          class="p-10 w-40 h-40 lg:w-50 lg:h-50 md:w-45 md:h-45 bg-white/10 backdrop-blur-lg rounded-full flex flex-col items-center justify-center relative before:content-[''] before:absolute before:inset-0 before:border-2 before:border-white before:border-b-transparent before:rounded-full before:pointer-events-none before:animate-spin">
+          <i class="fas fa-shield-alt text-gray-400 lg:text-4xl md:text-3xl text-2xl mb-5"></i>
+          <span class="font-semibold lg:text-3xl text-2xl text-white">+ 50</span>
+          <p class="text-white texto-pequeño">Equipos registrados</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

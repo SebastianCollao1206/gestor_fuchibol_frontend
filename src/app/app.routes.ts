@@ -1,6 +1,7 @@
 import { Routes } from '@angular/router';
 import { ClientLayout } from './layouts/client-layout/client-layout';
 import { Index } from './features/client/pages/index';
+import { Torneo } from './features/client/pages/torneo/torneo';
 
 export const routes: Routes = [
     {
@@ -15,6 +16,10 @@ export const routes: Routes = [
             {
                 path: 'index',
                 component: Index
+            },
+            {
+                path: 'buscar-torneo',
+                component: Torneo
             }
         ]
     }

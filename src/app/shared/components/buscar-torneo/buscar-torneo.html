@@ -1,0 +1,166 @@
+<section class="seccion text-center justify-center ">
+    <h1 class="titulo ">
+        Busca tu torneo o liga
+    </h1>
+
+    <div class="flex justify-center mt-4">
+        <p class="texto-pequeño text-white max-w-4xl text-center leading-relaxed">
+            En esta sección podrás buscar el torneo o liga que necesitas, para encontrarlo debes escribir su nombre.
+            Recuerda que si el campeonato está en modo privado no lo podrás encontrar.
+        </p>
+    </div>
+
+    <!-- Barra de búsqueda -->
+    <div class="max-w-2xl mx-auto py-15">
+        <div class="relative">
+            <input type="text" id="searchInput"
+                class="w-full bg-zinc-600 text-white placeholder-zinc-300 px-6 py-4 rounded-xl border-2 border-zinc-500 focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-400/20 transition-all duration-300 texto-mediano"
+                placeholder="Escribe el nombre del torneo..." oninput="handleSearchInput(this)">
+            <button
+                class="absolute right-6 top-1/2 transform -translate-y-1/2 text-zinc-300 hover:text-white transition-colors duration-300">
+                <i class="fas fa-search texto-mediano"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Tabla de torneos -->
+    <div class=" mx-auto">
+        <div class="bg-zinc-800/50 backdrop-blur-md rounded-2xl overflow-hidden border-2 border-zinc-700">
+            <!-- Header de la tabla -->
+            <div class="bg-zinc-700/80 px-6 py-4 border-b border-zinc-600">
+                <h3 class="texto-normal font-semibold text-white">Torneos Disponibles</h3>
+            </div>
+
+            <!-- Tabla -->
+            <div class="overflow-x-auto">
+                <table class="w-full">
+                    <thead>
+                        <tr class="bg-zinc-700/50 text-center">
+                            <th class="py-5 texto-pequeño font-semibold text-zinc-300 uppercase tracking-wider">Nombre
+                            </th>
+                            <th class="py-5 texto-pequeño font-semibold text-zinc-200 uppercase tracking-wider">País
+                            </th>
+                            <th class="py-5 texto-pequeño font-semibold text-zinc-200 uppercase tracking-wider">Ciudad
+                            </th>
+                            <th class="py-5 texto-pequeño font-semibold text-zinc-200 uppercase tracking-wider">
+                                Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-zinc-600">
+                        <tr class="hover:bg-zinc-700/30 transition-colors duration-300 text-center text-zinc-300">
+                            <td class="py-4 px-6">
+                                <div>
+                                    <div class="text-white texto-pequeño">Copa América Local</div>
+                                    <div class="text-zinc-400 md:text-sm text-xs">Torneo profesional</div>
+                                </div>
+                            </td>
+                            <td class="py-4 px-6 texto-pequeño">Argentina</td>
+                            <td class="py-4 px-6 texto-pequeño">Buenos Aires</td>
+                            <td class="py-4 px-6">
+                                <button class="btn btn-azul px-4 py-2 rounded-lg">
+                                    <i class="fas fa-eye mr-2"></i>
+                                    Ver Torneo
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr class="hover:bg-zinc-700/30 transition-colors duration-300 text-center text-zinc-300">
+                            <td class="py-4 px-6">
+
+                                <div>
+                                    <div class="text-white texto-pequeño">Liga Premier Juvenil</div>
+                                    <div class="text-zinc-400 md:text-sm text-xs">Categoría Sub-20</div>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 texto-pequeño">México</td>
+                            <td class="px-6 py-4 texto-pequeño">Ciudad de México</td>
+                            <td class="px-6 py-4 text-center">
+                                <button class="btn btn-azul px-4 py-2 rounded-lg">
+                                    <i class="fas fa-eye mr-2"></i>
+                                    Ver Torneo
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr class="hover:bg-zinc-700/30 transition-colors duration-300 text-center text-zinc-300">
+                            <td class="px-6 py-4">
+                                <div>
+                                    <div class="text-white texto-pequeño">Torneo de Verano 2024</div>
+                                    <div class="text-zinc-400 md:text-sm text-xs">Amateur - Mixto</div>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 texto-pequeño">Colombia</td>
+                            <td class="px-6 py-4 texto-pequeño">Medellín</td>
+                            <td class="px-6 py-4 text-center">
+                                <button
+                                    class="btn btn-azul px-4 py-2 rounded-lg">
+                                    <i class="fas fa-eye mr-2"></i>
+                                    Ver Torneo
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr class="hover:bg-zinc-700/30 transition-colors duration-300 text-center text-zinc-300">
+                            <td class="px-6 py-4">
+                                <div>
+                                    <div class="text-white texto-pequeño">Torneo de Verano 2024</div>
+                                    <div class="text-zinc-400 md:text-sm text-xs">Amateur - Mixto</div>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 texto-pequeño">Colombia</td>
+                            <td class="px-6 py-4 texto-pequeño">Medellín</td>
+                            <td class="px-6 py-4 text-center">
+                                <button
+                                    class="btn btn-azul px-4 py-2 rounded-lg">
+                                    <i class="fas fa-eye mr-2"></i>
+                                    Ver Torneo
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr class="hover:bg-zinc-700/30 transition-colors duration-300 text-center text-zinc-300">
+                            <td class="px-6 py-4">
+                                <div>
+                                    <div class="text-white texto-pequeño">Torneo de Verano 2024</div>
+                                    <div class="text-zinc-400 md:text-sm text-xs">Amateur - Mixto</div>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 texto-pequeño">Colombia</td>
+                            <td class="px-6 py-4 texto-pequeño">Medellín</td>
+                            <td class="px-6 py-4 text-center">
+                                <button
+                                    class="btn btn-azul px-4 py-2 rounded-lg">
+                                    <i class="fas fa-eye mr-2"></i>
+                                    Ver Torneo
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="bg-zinc-700/50 px-3 md:px-6 lg:px-12 py-4 border-t border-zinc-600 flex justify-between gap-4 items-center">
+                <div class="text-zinc-400 lg:text-base md:text-sm text-xs">
+                    Mostrando 1-5 de 23 torneos
+                </div>
+                <div class="flex lg:space-x-3 md:space-x-2 space-x-1">
+                    <button
+                        class="px-3 py-1 bg-zinc-600 hover:bg-zinc-500 text-white rounded transition-colors duration-300 disabled:opacity-50"
+                        disabled>
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="px-3 py-1 bg-zinc-500 text-white rounded">1</button>
+                    <button
+                        class="px-3 py-1 bg-zinc-600 hover:bg-zinc-500 text-white rounded transition-colors duration-300">2</button>
+                    <button
+                        class="px-3 py-1 bg-zinc-600 hover:bg-zinc-500 text-white rounded transition-colors duration-300">3</button>
+                    <button
+                        class="px-3 py-1 bg-zinc-600 hover:bg-zinc-500 text-white rounded transition-colors duration-300">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
