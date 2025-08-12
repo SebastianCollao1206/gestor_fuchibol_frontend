@@ -51,15 +51,15 @@
       </p>
 
       <div class="flex flex-col md:flex-row gap-6 mt-12 min-[500px]:max-[768px]:items-start">
-        <button class="btn btn-verde">
+        <a routerLink="/login" class="btn btn-verde">
           <i class="fas fa-plus-circle mr-2"></i>
           ¿Eres organizador? Crea tu torneo
-        </button>
+        </a>
 
-        <button class="btn btn-azul">
+        <a routerLink="/buscar-torneo" class="btn btn-azul">
           <i class="fas fa-magnifying-glass mr-2"></i>
           Buscar Torneos
-        </button>
+        </a>
       </div>
     </div>
   </div>
@@ -115,9 +115,11 @@
   </div>
 </section>
 
-<app-carrusel></app-carrusel>
+<app-carrusel-component></app-carrusel-component>
 
-<app-faq></app-faq>
+<!-- <app-faq></app-faq> -->
+
+<app-faq-component></app-faq-component>
 
 <section
   class="relative bg-[url('https://img.freepik.com/fotos-premium/balon-futbol-o-futbol-negro-sobre-fondo-negro-reflejos-superficie-texturizada_158001-4281.jpg')] bg-cover bg-center seccion">

@@ -3,13 +3,12 @@ import { CommonModule } from '@angular/common';
 import { RouterModule, Router } from '@angular/router';
 
 @Component({
-  selector: 'app-footer',
-  imports: [CommonModule],
-  templateUrl: './footer.html',
-  styleUrl: './footer.css'
+  selector: 'app-footer-client',
+  imports: [CommonModule, RouterModule],
+  templateUrl: './footer-client.html',
+  styleUrl: './footer-client.css'
 })
-export class Footer {
-
+export class FooterClient {
   constructor(private router: Router) { }
 
   currentYear = new Date().getFullYear();
@@ -22,22 +21,15 @@ export class Footer {
   ];
 
   enlaces = {
-    plataforma: [
-      { texto: 'Buscar Torneos', url: '#' },
-      { texto: 'Crear Torneo', url: '#' },
-      { texto: 'FaQ', url: '#' },
-      { texto: 'Inicio', url: '#' }
+    secciones: [
+      { texto: 'Buscar Torneos', url: '/buscar-torneo' },
+      { texto: 'Crear Torneo', url: '/login' },
+      { texto: 'FaQ', url: '/faq' },
+      { texto: 'Inicio', url: '/index' }
     ],
-    soporte: [
+    contacto: [
       { texto: 'fut_control@gmail.com', url: '#' },
       { texto: '970-427-451', url: '#' },
-     
-    ],
-    legal: [
-      { texto: 'Términos de Servicio', url: '#' },
-      { texto: 'Política de Privacidad', url: '#' },
-      { texto: 'Cookies', url: '#' },
-      { texto: 'Aviso Legal', url: '#' }
     ]
   };
 

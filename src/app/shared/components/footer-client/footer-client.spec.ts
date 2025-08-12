@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Carrusel } from './carrusel';
+import { FooterClient } from './footer-client';
 
-describe('Carrusel', () => {
-  let component: Carrusel;
-  let fixture: ComponentFixture<Carrusel>;
+describe('FooterClient', () => {
+  let component: FooterClient;
+  let fixture: ComponentFixture<FooterClient>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Carrusel]
+      imports: [FooterClient]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Carrusel);
+    fixture = TestBed.createComponent(FooterClient);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

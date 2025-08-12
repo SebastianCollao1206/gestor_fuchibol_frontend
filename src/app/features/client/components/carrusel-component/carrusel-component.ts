@@ -3,14 +3,13 @@ import { CommonModule } from '@angular/common';
 import { register } from 'swiper/element/bundle';
 
 @Component({
-  selector: 'app-carrusel',
+  selector: 'app-carrusel-component',
   imports: [CommonModule],
-  templateUrl: './carrusel.html',
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
-  styleUrl: './carrusel.css'
+  templateUrl: './carrusel-component.html',
+  styleUrl: './carrusel-component.css'
 })
-export class Carrusel{
-   
+export class CarruselComponent {
   constructor() {
     register();
   }

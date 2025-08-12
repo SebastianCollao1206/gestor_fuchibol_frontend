@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Sidebar } from './sidebar';
+import { HeaderClient } from './header-client';
 
-describe('Sidebar', () => {
-  let component: Sidebar;
-  let fixture: ComponentFixture<Sidebar>;
+describe('HeaderClient', () => {
+  let component: HeaderClient;
+  let fixture: ComponentFixture<HeaderClient>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Sidebar]
+      imports: [HeaderClient]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Sidebar);
+    fixture = TestBed.createComponent(HeaderClient);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

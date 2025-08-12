@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Header } from './header';
+import { BuscarTorneoComponent } from './buscar-torneo-component';
 
-describe('Header', () => {
-  let component: Header;
-  let fixture: ComponentFixture<Header>;
+describe('BuscarTorneoComponent', () => {
+  let component: BuscarTorneoComponent;
+  let fixture: ComponentFixture<BuscarTorneoComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Header]
+      imports: [BuscarTorneoComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Header);
+    fixture = TestBed.createComponent(BuscarTorneoComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

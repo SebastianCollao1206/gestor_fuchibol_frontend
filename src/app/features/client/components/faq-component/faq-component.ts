@@ -9,12 +9,13 @@ interface PreguntaFrecuente {
 }
 
 @Component({
-  selector: 'app-faq',
+  selector: 'app-faq-component',
   imports: [CommonModule],
-  templateUrl: './faq.html',
-  styleUrl: './faq.css'
+  templateUrl: './faq-component.html',
+  styleUrl: './faq-component.css'
 })
-export class Faq {
+
+export class FaqComponent {
   preguntas: PreguntaFrecuente[] = [
     {
       id: 'p1',

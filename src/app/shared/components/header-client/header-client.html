@@ -1,5 +1,6 @@
-<header [class]="getHeaderClass()"  class="text-white w-full justify-between flex py-4 lg:py-6 px-5 lg:px-20 md:px-13 absolute z-2">
-    
+<header [class]="getHeaderClass()"
+    class="text-white w-full justify-between flex py-4 lg:py-6 px-5 lg:px-20 md:px-13 absolute z-2">
+
     <div class="logo mr-6">
         <a href="">
             <img src="IMG/logo3.png" alt="logo">
@@ -7,20 +8,23 @@
     </div>
 
     <nav class="flex items-center lg:gap-14 md:gap-9 gap-6 text-sm font-medium items min-[768px]:max-[799px]:md:gap-6">
-        
-        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#">
+
+        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" routerLink="/index"
+            routerLinkActive="active">
             <i class="fa-solid fa-house-chimney md:mr-3"></i>
             <span class="hidden md:inline">Inicio</span>
         </a>
-        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#">
+        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" routerLink="/buscar-torneo"
+            routerLinkActive="active">
             <i class="fa-solid fa-magnifying-glass md:mr-3"></i>
             <span class="hidden md:inline">Torneos</span>
         </a>
-        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#" (click)="scrollToSection('faq', $event)">
+        <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" routerLink="/faq"
+            routerLinkActive="active">
             <i class="fa-solid fa-circle-question md:mr-3"></i> <span class="hidden md:inline">FaQ</span>
         </a>
         <a class="item px-2 py-3 hover:dark:bg-zinc-700 rounded-md flex items-center" href="#">
-            <i class="fa-solid fa-user md:mr-3"></i> 
+            <i class="fa-solid fa-user md:mr-3"></i>
             <span class="hidden md:inline">Iniciar Sesión</span>
         </a>
 

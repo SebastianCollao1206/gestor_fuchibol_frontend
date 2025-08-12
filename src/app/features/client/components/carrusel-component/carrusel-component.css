@@ -1,0 +1,53 @@
+:host {
+    --swiper-navigation-color: #ffffff;
+    --swiper-pagination-color: #ffffff;
+    --swiper-pagination-bullet-size: 10px;
+    --swiper-pagination-bullet-inactive-color: rgba(255, 255, 255, 0.3);
+    --swiper-pagination-bullet-inactive-opacity: 1;
+    --swiper-navigation-size: 5px !important;
+}
+
+swiper-container {
+  width: 100%;
+}
+
+swiper-container::part(bullet) {
+    transition: all 0.3s ease; 
+}
+
+swiper-container::part(bullet-active) {
+    transform: scale(1.2); 
+}
+
+swiper-container::part(button-prev),
+swiper-container::part(button-next) {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border-radius: 50%; 
+    padding: 15px;
+    height: 20px;
+    width: 20px;
+    transition: all 0.3s ease;
+}
+
+swiper-container::part(button-prev):hover,
+swiper-container::part(button-next):hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 1024px) {
+    swiper-container::part(navigation) {
+        display: none !important;
+    }
+    
+    swiper-container::part(button-prev),
+    swiper-container::part(button-next) {
+        display: none !important;
+    }
+}
+
+@media (max-width: 640px) {
+  :host {
+    --swiper-pagination-bullet-size: 8px;
+  }
+}

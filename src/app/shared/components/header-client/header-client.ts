@@ -1,14 +1,14 @@
 import { Component, HostListener } from '@angular/core';
 import { Router, RouterModule, Routes } from '@angular/router'
 import { CommonModule } from '@angular/common';
-@Component({
-  selector: 'app-header',
-  imports: [RouterModule, CommonModule],
-  templateUrl: './header.html',
-  styleUrl: './header.css'
-})
-export class Header {
 
+@Component({
+  selector: 'app-header-client',
+  imports: [CommonModule, RouterModule],
+  templateUrl: './header-client.html',
+  styleUrl: './header-client.css'
+})
+export class HeaderClient {
   constructor(private router: Router) {}
 
   //PARA ADMIN
@@ -25,18 +25,17 @@ export class Header {
   // }
 
   // Método para scroll a cualquier sección
-  scrollToSection(sectionId: string, event: Event) {
-    event.preventDefault();
-    const element = document.getElementById(sectionId);
-    if (element) {
-      // Ajustar offset para compensar header fijo
-      const offsetTop = element.offsetTop - 0;
-      window.scrollTo({
-        top: offsetTop,
-        behavior: 'smooth'
-      });
-    }
-  }
+  // scrollToSection(sectionId: string, event: Event) {
+  //   event.preventDefault();
+  //   const element = document.getElementById(sectionId);
+  //   if (element) {
+  //     const offsetTop = element.offsetTop - 0;
+  //     window.scrollTo({
+  //       top: offsetTop,
+  //       behavior: 'smooth'
+  //     });
+  //   }
+  // }
 
   getHeaderClass(): string {
     const route = this.router.url;
