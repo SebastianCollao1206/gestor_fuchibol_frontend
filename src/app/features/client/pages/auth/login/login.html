@@ -1,1 +1,90 @@
-<p>login works!</p>
+<div class="h-screen flex items-center justify-center seccion">
+    <div class="bg-zinc-800/50 rounded-2xl border-2 border-zinc-700 lg:max-w-4xl md:max-w-xl sm:max-w-lg w-full  overflow-hidden">
+        <div class="grid lg:grid-cols-2 grid-cols-1">
+            <div class="bg-gradient-to-br from-blue-800 to-zinc-800 p-8 lg:p-12 lg:flex items-center hidden">
+                <div class="text-center">
+                    <img src="IMG/login.png" alt="img_login" class="object-cover" />
+                    <h2 class="texto-grande font-bold text-white mb-4 mt-8">
+                        Bienvenido de vuelta
+                    </h2>
+                    <p class="text-zinc-300 texto-pequeño">
+                        Accede a tu cuenta para gestionar tus torneos y ligas deportivas
+                    </p>
+                </div>
+            </div>
+
+            <div class="p-8 lg:p-12">
+                <div class="hidden md:flex justify-end mb-3">
+                    <a routerLink="/index" class="text-zinc-400 hover:text-white transition-colors duration-300">
+                        <i class="fas fa-times text-xl"></i>
+                    </a>
+                </div>
+
+                <div class="text-center mb-8">
+                    <h1 class="text-2xl lg:text-3xl leading-normal font-bold text-white mb-3">
+                        Iniciar Sesión
+                    </h1>
+                    <p class="text-zinc-400 texto-pequeño">
+                        Ingresa tus credenciales para continuar
+                    </p>
+                </div>
+
+                <form class="gap-6 flex flex-col">
+                    <div>
+                        <label class="label-general texto-pequeño">
+                            Correo electrónico
+                        </label>
+                        <div class="relative">
+                            <input type="email"
+                                class="input-general pr-12"
+                                placeholder="ejemplo@gmail.com">
+                            <i class="fas fa-envelope texto-pequeño icono-input"></i>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="label-general texto-pequeño">
+                            Contraseña
+                        </label>
+                        <div class="relative">
+                            <input [type]="verPassword ? 'text' : 'password'"
+                                class="input-general texto-pequeño"
+                                placeholder="•••••••">
+                            <button type="button"
+                                (click)="toggleVerPassword()"
+                                class="icono-input hover:text-white transition-colors duration-300">
+                                <i class="texto-pequeño fas" [ngClass]="verPassword ? 'fa-eye-slash' : 'fa-eye'" ></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between text-center">
+                        <label class="flex items-center">
+                                <input type="checkbox" class="w-4 h-4 text-blue-500 bg-zinc-700 border-zinc-600 rounded focus:ring-blue-400 focus:ring-2">
+                                <span class="ml-2 texto-pequeño text-zinc-400">Recordarme</span>
+                            </label>
+
+                        <a href="#"
+                            class="texto-pequeño text-blue-400 hover:text-blue-300 transition-colors duration-300">
+                            ¿Olvidaste tu contraseña?
+                        </a>
+                    </div>
+
+                    <button type="submit" class="btn btn-azul mt-4">
+                        Ingresar
+                    </button>
+
+                    <div class="text-start ">
+                        <p class="texto-pequeño text-zinc-400">
+                            ¿No tienes una cuenta?
+                            <a routerLink="/registro"
+                                class="text-center sm:ms-5 ms:0 text-blue-400 hover:text-blue-300 transition-colors duration-300 font-medium">
+                                Registrarse
+                            </a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
